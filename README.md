@@ -59,28 +59,28 @@ The dashboard provides a 360° view of AtliQ Hardware’s business operations ac
 **Overall Report**
 
 Home Page of the Dashboard
-<img width="1024" height="592" alt="1" src="https://github.com/user-attachments/assets/aed72c6c-437f-4bd4-ac95-69891843c73a" />
+<img width="8636" height="4850" alt="1" src="https://github.com/user-attachments/assets/2486fd29-c58b-4b8e-860a-3ab4d678b412" />
 
 Finance View
-<img width="1024" height="592" alt="2" src="https://github.com/user-attachments/assets/8f08184d-7bfc-4fff-bde9-a82f705d392e" />
+<img width="12135" height="6832" alt="2" src="https://github.com/user-attachments/assets/d0b6dcbf-8f00-45e7-8970-f8ca428710c7" />
 
 Sales View
-<img width="1024" height="592" alt="3" src="https://github.com/user-attachments/assets/822eaa5c-ff81-430f-8fed-730a218b80f2" />
+<img width="12153" height="6798" alt="3" src="https://github.com/user-attachments/assets/647c7057-a39a-412f-afdb-00ab6d357c96" />
 
 Marketing View
-<img width="1024" height="592" alt="4" src="https://github.com/user-attachments/assets/29cbf91e-3c19-42ea-bb43-4010d8bd3011" />
+<img width="12131" height="6798" alt="4" src="https://github.com/user-attachments/assets/8cad25a6-6af8-4efb-b384-2d0f6a2630cc" />
 
 Supply Chain View
-<img width="1024" height="592" alt="5" src="https://github.com/user-attachments/assets/f578924a-204a-4773-a8ae-601c8bb23622" />
+<img width="12152" height="6821" alt="5" src="https://github.com/user-attachments/assets/3910d8e8-b510-430a-bee5-1800b02b5fc9" />
 
 Executive View
-<img width="1024" height="592" alt="6" src="https://github.com/user-attachments/assets/2b4b6694-0ae3-48c2-a208-136c0a9f726c" />
+<img width="12134" height="6823" alt="6" src="https://github.com/user-attachments/assets/1049f9d3-5705-4854-8360-3effe572a105" />
 
 Info Page
-<img width="1024" height="592" alt="7" src="https://github.com/user-attachments/assets/0fec0594-884a-4069-b35b-359452793edb" />
+<img width="12086" height="6801" alt="7" src="https://github.com/user-attachments/assets/8bfab06e-7e52-4225-97c5-a8707e5502c8" />
 
 Support Page
-<img width="1024" height="592" alt="8" src="https://github.com/user-attachments/assets/29b883db-3292-4e30-a93f-ae503e6c77dd" />
+<img width="12149" height="6809" alt="8" src="https://github.com/user-attachments/assets/c31bc7ac-4fee-4507-8e9a-972952bc8c0d" />
 
 ## 🚀 Project Outcome  
 
@@ -91,8 +91,3 @@ It enables:
 - **Sales & Marketing Teams** → Identify key customers, products, and markets  
 - **Supply Chain Teams** → Track forecast accuracy and optimize planning  
 - **Executives** → Make smarter and faster decisions with confidence  
-
-
-
-
-
